@@ -1,0 +1,368 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap);
+* {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+/*Background of the About Me page*/
+
+body {
+  background: #A1B3E3;
+  z-index: 1;
+}
+
+/*Navigation Bar*/
+
+.Navigation_Bar {
+  background-color: black;
+  max-width: 100%;
+  height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.logo {
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Navigation_Words{
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 95px;
+  font-weight: bold;
+  font-size: 25px;
+  text-decoration: none;
+  outline: none;
+}
+
+.Navigation_Words a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  padding-bottom: 10px;
+}
+
+.Navigation_Words a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.Navigation_Words a:hover::after {
+  width: 135%;
+}
+
+.SocialMedia {
+  display: flex;
+  gap: 20px;
+  margin-right: 30px;
+}
+
+.SocialMedia a {
+  width: 80px;
+  height: 80px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.SocialMedia a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 4px solid white;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.SocialMedia a:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.SocialMedia img {
+  width: 32px;
+  height: 32px;
+  position: relative;
+  z-index: 2;
+}
+
+.Title_Text {
+  color: black;
+  font-weight: bolder;
+  font-size: 92px;
+  padding: 30px;
+  margin: 30px;
+}
+
+.Box_For_Contact {
+  background-color: #202a44;
+  height: 770px;
+  width : 90%;
+  margin-top: 70px;
+  border-radius: 50px;
+  margin-left: 65px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 320px;
+}
+
+.SocialMediaWords {
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  margin-left: 70px;
+  margin-top: -580px;
+  
+}
+
+.SocialMediaInstagram {
+  margin-left: -330px;
+  margin-top: -460px;
+}
+
+.SocialMediaYoutube {
+  margin-left: -10px;
+  margin-top: -455px;
+}
+
+.SocialMediaTwitter {
+  margin-top: -455px;
+}
+
+.ContactImages {
+  margin-top: -250px;
+  margin-bottom: 150px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 600px; 
+}
+
+.ContactInfo {
+  color: black;
+  font-size: 32px;
+  font-weight: bold;
+  margin-left: 30px;
+  margin-top: -100px;
+  margin-bottom: 150px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 490px; 
+}
+
+.ContactBox {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 600px;
+
+}
+
+.ContactFormBox1 {
+  background-color: white;
+  padding: 15px;
+  margin-left: 50px;
+  margin-top: -600px;
+  border-radius: 999px;
+  width: 750px;
+  font-size: 24px;
+  border-color:   black;
+}
+
+.ContactFormBox1 input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 24px;
+}
+
+.ContactFormBox2 {
+  background-color: white;
+  padding: 15px;
+  margin-left: 50px;
+  border-radius: 999px;
+  width: 750px;
+  font-size: 24px;
+  border-color:   black;
+}
+
+.ContactFormBox2 input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 24px;
+}
+
+.ContactFormBox3_1 {
+  background-color: white;
+  padding: 15px;
+  margin-left: 50px;
+  border-radius: 999px;
+  width: 750px;
+  font-size: 24px;
+  border-color:   black;
+}
+
+.ContactFormBox3_1 input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 24px;
+}
+
+.ContactFormBox3 {
+  background-color: white;
+  padding: 15px;
+  margin-left: 50px;
+  margin-bottom: -50px;
+  border-radius: 40px;
+  width: 750px;
+  height: 300px;
+  font-size: 24px;
+  border-color:   black;
+}
+
+.ContactFormBox3 textarea {
+  width: 750px;
+  height: 300px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 24px;
+}
+
+.Button {
+  margin-bottom: 0px;
+}
+
+.SubmitButton {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 10px 5px;
+  background-color: #6281d0;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  font-size: 24px;
+  font-weight: bold;
+  border: 10px black;
+  width: 140px;
+  cursor: pointer;
+  margin-left: 45px;   
+}
+
+.SubmitButton:hover {
+  background-color: #6281d0;
+}
+
+.SubmitButton span {
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}	
+
+.SubmitButton span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  right: -20px;
+  transition: 0.5s;
+}
+
+.SubmitButton:hover span {
+  padding-right: 25px;
+}
+
+.SubmitButton:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+/*footer*/
+.footer {
+  position: absolute;
+  left: 0;
+  bottom: auto;
+  width: 100%;
+  height: 290px;
+  background-color: black;
+  color: white;
+}
+
+.footer_words {
+  padding-top: 35px;
+  padding-left: 38px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.footer_logo {
+  position: absolute;
+  padding-left: 38px;
+  padding-top: 10px;
+}
+
+.SocialMedia_Icons {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  top: 38px;
+  display: flex;
+  gap: 45px;
+}
+
+.SocialMedia_Icons a {
+  width: 60px;
+  height: 60px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.SocialMedia_Icons a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 3px solid white;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(1.5);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.SocialMedia_Icons a:hover::before {
+  opacity: 1;
+  transform: scale(1.5);
+}
+
+.SocialMedia_Icons img {
+  width: 24px;
+  height: 24px;
+  position: relative;
+}
